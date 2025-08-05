@@ -1,0 +1,8 @@
+Git is my 1st Learn skill !
+I love Git 
+Git isa the foundation for software development 
+
+checking version control status
+
+
+git status
